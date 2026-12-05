@@ -1,0 +1,6 @@
+{
+  "name": "ShubhVivah",
+  "description": "Indian Wedding Service Booking Marketplace with 4-level India location search, Customer, Vendor, and Admin panels in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
